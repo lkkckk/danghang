@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
-/* Homepage pastel gradient backdrop */
+/* Homepage low-poly pastel backdrop */
 .pastel-bg {
     background:
-        radial-gradient(circle at 85% 20%, rgba(205, 238, 255, 0.9) 0%, rgba(205, 238, 255, 0) 45%),
-        radial-gradient(circle at 15% 80%, rgba(191, 163, 255, 0.6) 0%, rgba(191, 163, 255, 0) 40%),
-        radial-gradient(circle at 50% 65%, rgba(255, 199, 233, 0.5) 0%, rgba(255, 199, 233, 0) 50%),
-        linear-gradient(135deg, #fbe7f1 0%, #e9ecff 45%, #e6f7ff 100%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='xMidYMid slice'%3E%3Crect width='1200' height='800' fill='%23eaf6f7'/%3E%3Cpolygon points='0,0 300,0 200,180' fill='%239fdad9'/%3E%3Cpolygon points='300,0 600,0 520,220 200,180' fill='%23bfe9e3'/%3E%3Cpolygon points='600,0 900,0 760,200 520,220' fill='%23a6d7ef'/%3E%3Cpolygon points='900,0 1200,0 1200,180 760,200' fill='%238ccfe0'/%3E%3Cpolygon points='0,0 200,180 0,320' fill='%23cbeee6'/%3E%3Cpolygon points='200,180 520,220 360,420 0,320' fill='%23d3f0e8'/%3E%3Cpolygon points='520,220 760,200 880,420 360,420' fill='%23b7e7e1'/%3E%3Cpolygon points='760,200 1200,180 1200,420 880,420' fill='%239ad3df'/%3E%3Cpolygon points='0,320 360,420 220,620 0,720' fill='%23e6f4f6'/%3E%3Cpolygon points='360,420 880,420 720,620 220,620' fill='%23cfeee8'/%3E%3Cpolygon points='880,420 1200,420 1200,720 720,620' fill='%23b2e0d1'/%3E%3Cpolygon points='0,720 220,620 520,800 0,800' fill='%23f0f8f8'/%3E%3Cpolygon points='220,620 720,620 980,800 520,800' fill='%23d8f1ec'/%3E%3Cpolygon points='720,620 1200,720 1200,800 980,800' fill='%23c2e6e0'/%3E%3C/svg%3E"),
+        linear-gradient(135deg, rgba(180, 230, 236, 0.35) 0%, rgba(214, 245, 236, 0.35) 45%, rgba(255, 255, 255, 0.6) 100%);
     background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
 }
 
 /* 自定义滚动条 */
@@ -63,6 +63,10 @@
     color: transparent;
     letter-spacing: -0.025em;
     line-height: 1;
+}
+
+.clock-shift {
+    transform: translateX(-5px);
 }
 
 /* 卡片悬停光效 */

@@ -1,4 +1,5 @@
 # MyNav Dashboard
+[GitHub Repository](https://github.com/lkkckk/danghang)
 
 一个现代化的个人导航仪表盘，使用 Vite 构建。
 
