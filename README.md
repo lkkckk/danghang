@@ -44,7 +44,7 @@ npm install
 npm run dev
 ```
 
-开发服务器将在 `http://localhost:3000` 启动。
+开发服务器将在 `http://localhost:8088` 启动。
 
 ### 构建生产版本
 
